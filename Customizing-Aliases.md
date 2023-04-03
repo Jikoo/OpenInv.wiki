@@ -65,11 +65,11 @@ Arguments in modifiers are 1-indexed.
 
 |Modifier|Description|
 |--------|-----------|
-|$X|The argument at X index.|
-|$X-|The argument at X index and all subsequent arguments.|
-|$$X|An argument that is required for the alias to function.|
-|$$X-|An argument that is required for the alias to function and all subsequent arguments.|
-|\$|A `$` character.|
+|`$X`|The argument at X index.|
+|`$X-`|The argument at X index and all subsequent arguments.|
+|`$$X`|An argument that is required for the alias to function.|
+|`$$X-`|An argument that is required for the alias to function and all subsequent arguments.|
+|`\$`|A `$` character.|
 
 ### Examples
 
@@ -78,61 +78,60 @@ Arguments in modifiers are 1-indexed.
 <tr>
 <td>Execute a command using only the specified arguments.</td>
 <td>
-```yaml
+<pre><code>
 aliases:
   say2:
   - "say $1 $2"
-```
+</code></pre>
 </td>
-<td>`/say2 Hello world! It is I!` -> `/say Hello world!`</td>
+<td><code>/say2 Hello world! It is I!</code> -> <code>/say Hello world!</code></td>
 </tr>
 <tr>
 <td>Execute another command, passing all arguments.</td>
 <td>
-```yaml
+<pre><code>
 aliases:
   s:
   - "say $1-"
-```
+</code></pre>
 </td>
-<td>`/s Hello world!` -> `/say Hello world!`</td>
+<td><code>/s Hello world!</code> -> <code>/say Hello world!</code></td>
 </tr>
 <tr>
 <td>Execute a command with a required argument.</td>
 <td>
-```yaml
-aliases:
+<pre><code>aliases:
   say1:
   - "say $$1"
-```
+</code></pre>
 </td>
 <td>
-<p>`/say1 Hello world!` -> `/say Hello`</p>
-<p>`/say1` -> usage failure</p>
+<p><code>/say1 Hello world!</code> -> <code>/say Hello</code></p>
+<p><code>/say1</code> -> usage failure</p>
 </td>
 </tr>
 <tr>
-<td>Execute a command with multiple required arguments, consuming subsequent arguments.</td>
+<td>Execute a command with a required argument that consumes all subsequent arguments.</td>
 <td>
-```yaml
+<pre><code>
 aliases:
   m:
   - "tell $1 $$2-"
-```
+</code></pre>
 </td>
 <td>
-<p>`/m Player Hello!` -> `/tell Player Hello!`</p>
-<p>`/m Player` -> usage failure</p>
+<p><code>/m Player Hello!</code> -> <code>/tell Player Hello!</code></p>
+<p><code>/m Player</code> -> usage failure</p>
 </tr>
 <tr>
-<td>Use a `$` character in an alias.</td>
+<td>Use a <code>$</code> character in an alias.</td>
 <td>
-```yaml
+<pre><code>
 aliases:
   money:
   - "say \$$1"
-```
+</code></pre>
 </td>
-<td>`/money 10` -> `/say $10`</td>
+<td><code>/money 10</code> -> <code>/say $10</code></td>
 </tr>
 </table>
