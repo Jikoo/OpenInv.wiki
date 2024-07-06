@@ -80,7 +80,7 @@ Old Node | Equivalent New Nodes
 `OpenInv.editender` | `openinv.enderchest.edit.self` and `openinv.enderchest.edit.other`
 `OpenInv.openenderall` | `openinv.enderchest.open.self` and `openinv.enderchest.open.other`
 `OpenInv.exempt` | `openinv.access.level.1`
-`OpenInv.override` | `openinv.access.level.2`
+`OpenInv.override` | `openinv.access.level.1`
 `OpenInv.crossworld` | `openinv.access.crossworld`
 `OpenInv.search` | `openinv.search.inventory`
 `OpenInv.searchenchant` | `openinv.search.inventory`
