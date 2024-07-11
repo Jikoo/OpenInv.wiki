@@ -14,14 +14,16 @@ At least one viewing node is required to use [`/openinv`](Commands#openinv).
 
 #### Editing Permissions (`openinv.inventory.edit`)
 `openinv.inventory.edit.self`: Permission to edit own inventory. Also grants `openinv.inventory.open.self` for convenience.  
-`openinv.inventory.edit.other`: Permission to edit others' inventories. Also grants `openinv.inventory.open.other` for convenience.
+`openinv.inventory.edit.other`: Permission to edit others' inventories. Also grants `openinv.inventory.open.other` for convenience.  
+> [!NOTE]
+> As these permissions grant viewing nodes, if you negate them, you indirectly negate the viewing nodes. To allow viewing you will need to explicitly grant the viewing nodes.
 
 #### Editor Slot Control (`openinv.inventory.slot`)
 `openinv.inventory.slot.head.any`: Allow putting any item into the head slot.  
 `openinv.inventory.slot.chest.any`: Allow putting any item into the chest slot.  
 `openinv.inventory.slot.legs.any`: Allow putting any item into the legs slot.  
 `openinv.inventory.slot.feet.any`: Allow putting any item into the feet slot.  
-`openinv.inventory.slot.drop`: Allow access to the drop slot, used to drop items as if the player had dropped them.  
+`openinv.inventory.slot.drop`: Allow access to the drop slot, used to drop items as if the player had dropped them. Access to the drop slot also requires permission to edit the viewed inventory.  
 > [!WARNING]
 > If a plugin ignores OpenInv's [slot types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/InventoryView.html#getSlotType(int)) and attempts to insert things into the wrong slots directly, they may still drop at the player - this is to prevent item deletion. Exercise caution with sorting plugins!
 
@@ -34,7 +36,9 @@ At least one viewing node is required to use [`/openender`](Commands#openender).
 
 #### Editing Permissions (`openinv.enderchest.edit`)
 `openinv.enderchest.edit.self`: Permission to edit own ender chest. Also grants `openinv.enderchest.open.self` for convenience.  
-`openinv.enderchest.edit.other`: Permission to edit others' ender chests. Also grants `openinv.enderchest.open.other` for convenience.
+`openinv.enderchest.edit.other`: Permission to edit others' ender chests. Also grants `openinv.enderchest.open.other` for convenience.  
+> [!NOTE]
+> As these permissions grant viewing nodes, if you negate them, you indirectly negate the viewing nodes. To allow viewing you will need to explicitly grant the viewing nodes.
 
 ### Player Access (`openinv.access`)
 `openinv.access.offline`: Access offline players for inventories, ender chests, and searching.  
