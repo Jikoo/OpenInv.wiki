@@ -77,7 +77,7 @@ Old Node | Equivalent New Nodes
 `OpenInv.*` | `openinv`
 `OpenInv.openinv` | `openinv.inventory.open.other`
 `OpenInv.openself` | `openinv.inventory.open.self`
-`OpenInv.editinv` | `openinv.inventory.edit.self` and `openinv.inventory.edit.other`
+`OpenInv.editinv` | `openinv.inventory.edit` and `openinv.inventory.slot`
 `OpenInv.openonline` | `openinv.access.online`
 `OpenInv.openoffline` | `openinv.access.offline`
 `OpenInv.openender` | `openinv.enderchest.open.self`
