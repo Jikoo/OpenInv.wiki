@@ -30,6 +30,13 @@ placeholders:
 
 There are also ways to use custom bitmap fonts to override inventory appearances. I'll admit, I don't really know how these operate beyond a surface level, but if you're an expert and want to use a textured font instead, OpenInv does offer a hidden-by-default prefix for your use. It uses the font `openinv:font/inventory` and white text, so your image should display correctly. Depending on whether the inventory is opened by the owner or another player, it will use translation key `openinv.container.inventory.self` or `openinv.container.inventory.other`.
 
+After this comes an uncolored translation key `openinv.container.inventory.prefix` with an empty default and a parameter of the owner's name.
+
 The secret prefix is followed by translation key `container.inventory`, then translation key `openinv.container.inventory.suffix` with a default of ` - %s` and a parameter of the owner's name.
 
 If that doesn't offer the customization you need, get in touch via an [issue](../issues) or change it yourself via Paper's title API/packets.
+
+## Customizing Ender Chests
+
+Similarly to the player inventory, ender chests start with translation key `openinv.container.enderchest.prefix` with an empty default and a parameter of the owner's name.  
+This is followed by `container.enderchest`, then `openinv.container.enderchest.suffix` with a default of ` - %s` and a parameter of the owner's name.
