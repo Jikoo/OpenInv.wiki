@@ -50,7 +50,7 @@ Access levels are a way to control who can access others' inventories. For examp
 > [!NOTE]
 > At this time, OpenInv does not support permissions for offline players - it's not a feature of Bukkit. If you want access nodes to work accurately, make sure to not grant `openinv.access.offline` to restricted users!
 
-Nodes are modelled after vanilla's [permission levels](https://minecraft.wiki/w/Permission_level). Everyone without a specific node has access level 0. An access level of greater than or equal to the target allows opening inventories.
+Nodes are modelled after vanilla's [permission levels](https://minecraft.wiki/w/Permission_level). Everyone without a specific node has access level 0. An access level of greater than or equal to the target allows opening inventories. Tie behavior is determined by the configuration setting `settings.equal-access`. Valid values are `allow` to allow, `deny` to block access, and `view` for view-only mode. The default is `view` to allow equals to check each other.
 
 `openinv.access.level.1`: Granted by `openinv.access`. Allows accessing players with access up to level 1.  
 `openinv.access.level.2`: **Not** granted by `openinv.access`! Allows accessing players with access up to level 2.  
@@ -83,8 +83,8 @@ Old Node | Equivalent New Nodes
 `OpenInv.openender` | `openinv.enderchest.open.self`
 `OpenInv.editender` | `openinv.enderchest.edit.self` and `openinv.enderchest.edit.other`
 `OpenInv.openenderall` | `openinv.enderchest.open.self` and `openinv.enderchest.open.other`
-`OpenInv.exempt` | `openinv.access.level.1`
-`OpenInv.override` | `openinv.access.level.1`
+`OpenInv.exempt` | `openinv.access.level.1` (with config setting `settings.equal-access: deny`)
+`OpenInv.override` | `openinv.access.level.2`
 `OpenInv.crossworld` | `openinv.access.crossworld`
 `OpenInv.search` | `openinv.search.inventory`
 `OpenInv.searchenchant` | `openinv.search.inventory`
