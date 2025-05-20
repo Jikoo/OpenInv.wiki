@@ -2,7 +2,7 @@
 **Description:** Open a player inventory like a chest. Mimics layout of player inventory - from top left, first four rows are main inventory with hotbar on the bottom. The final row has armor contents starting with helmet on the left, then the off hand slot, and finally slots to drop items as if the dropper was the player.  
 **Permission:** `openinv.inventory.open.self` or `openinv.inventory.open.other`  
 **Usage:** `/openinv [player]`  
-* Parameter `[player]`: Optional player name or UUID. Defaults to last opened player or self if no player inventory previously opened.  
+* Parameter `[player]`: Optional player name or UUID. Defaults to last opened player or self if no player inventory previously opened.
 
 **Aliases:** `oi`, `inv`, `open`
 
@@ -10,9 +10,21 @@
 **Description:** Open a player ender chest.  
 **Permission:** `openinv.enderchest.open.self` or `openinv.enderchest.open.other`  
 **Usage:** `/openender [player]`  
-* Parameter `[player]`: Optional player name or UUID. Defaults to last opened player or self if no ender chest previously opened.  
+* Parameter `[player]`: Optional player name or UUID. Defaults to last opened player or self if no ender chest previously opened.
 
 **Aliases:** `oe`
+
+# `clearinv`
+**Description:** Clear a player inventory. Must specify exact player! No fuzzy matching.  
+**Permission:** `openinv.clear.self` or `openinv.clear.other`  
+**Usage:** `/clearinv [player]`  
+* Parameter `[player]`: Optional player name or UUID. Defaults to self if not provided.
+
+# `clearender`
+**Description:** Clear a player ender chest. Must specify exact player! No fuzzy matching.  
+**Permission:** `openinv.clear.self` or `openinv.clear.other`  
+**Usage:** `/clearender [player]`  
+* Parameter `[player]`: Optional player name or UUID. Defaults to self if not provided.
 
 # `searchinv`
 **Description:** List all players online with a certain item in their inventory.  
