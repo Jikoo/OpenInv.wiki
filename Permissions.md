@@ -40,6 +40,15 @@ At least one viewing node is required to use [`/openender`](Commands#openender).
 > [!NOTE]
 > As these permissions grant viewing nodes, if you negate them, you indirectly negate the viewing nodes. To allow viewing you will need to explicitly grant the viewing nodes.
 
+### Clear Permissions (`openinv.clear`)
+At least one node is required to use `/clearinv` and `/clearender`.  
+
+`openinv.clear.self`: Permission to clear own inventory and ender chest.  
+`openinv.clear.other`: Permission to clear others' inventories and ender chests.  
+
+> [!NOTE]
+> These nodes are entirely separate from viewing and editing nodes! You can grant access to `/clearinv` without granting access to `/openinv` or `/openender`.
+
 ### Player Access (`openinv.access`)
 `openinv.access.offline`: Access offline players for inventories, ender chests, and searching.  
 `openinv.access.online`: Access online players for inventories, ender chests, and searching.  
