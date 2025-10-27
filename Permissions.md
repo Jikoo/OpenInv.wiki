@@ -83,8 +83,8 @@ Tie behavior is determined by access mode, defaulting to the configuration setti
 `openinv.container.silent`: Grants access to [`/silentcontainer`](Commands#silentcontainer).
 
 ### Search Features (`openinv.search`)
-`openinv.search.inventory`: Grants access to [`/searchinv`](Commands#searchinv), [`/searchender`](Commands#searchender), and [`/searchenchant`](Commands#searchenchant).
-`openinv.search.enderchest`: Grants access to [`/searchcontainer`](Commands#searchcontainer).
+`openinv.search.inventory`: Grants access to [`/searchinv`](Commands#searchinv), [`/searchender`](Commands#searchender), and [`/searchenchant`](Commands#searchenchant).  
+`openinv.search.container`: Grants access to [`/searchcontainer`](Commands#searchcontainer).
 
 ## Migrating From Versions < 5.0.0
 
