@@ -59,12 +59,21 @@ Access levels are a way to control who can access others' inventories. For examp
 > [!NOTE]
 > At this time, OpenInv does not support permissions for offline players - it's not a feature of Bukkit. If you want access nodes to work accurately, make sure to not grant `openinv.access.offline` to restricted users!
 
-Nodes are modelled after vanilla's [permission levels](https://minecraft.wiki/w/Permission_level). Everyone without a specific node has access level 0. An access level of greater than or equal to the target allows opening inventories. Tie behavior is determined by the configuration setting `settings.equal-access`. Valid values are `allow` to allow, `deny` to block access, and `view` for view-only mode. The default is `view` to allow equals to check each other.
+Nodes are modeled after vanilla's [permission levels](https://minecraft.wiki/w/Permission_level) and function like a ranking system. Everyone without a specific node has access level 0. Players with higher levels can access players with lower levels, and players with lower levels cannot access players with higher levels.
 
-`openinv.access.level.1`: Granted by `openinv.access`. Allows accessing players with access up to level 1.  
-`openinv.access.level.2`: **Not** granted by `openinv.access`! Allows accessing players with access up to level 2.  
-`openinv.access.level.3`: **Not** granted by `openinv.access`! Allows accessing players with access up to level 3.  
-`openinv.access.level.4`: **Not** granted by `openinv.access`! Allows accessing players with access up to level 4.
+> [!NOTE]
+> Access alone doesn't grant permission to use `/openinv`, `/openender`, or any other features! Players require the correct corresponding permissions to use features. Access levels are just a measure for controlling which subsets of others an individual has access to.
+
+`openinv.access.level.1`: Granted by `openinv.access`. Allows access to players with access up to level 1.  
+`openinv.access.level.2`: **Not** granted by `openinv.access`! Allows access to players with access up to level 2.  
+`openinv.access.level.3`: **Not** granted by `openinv.access`! Allows access to players with access up to level 3.  
+`openinv.access.level.4`: **Not** granted by `openinv.access`! Allows access to players with access up to level 4.
+
+Tie behavior is determined by access mode, defaulting to the configuration setting `settings.equal-access`. Valid values are `allow` to allow, `deny` to block access, and `view` for view-only mode. The default is `allow`. Permissions are available to override the configuration setting.
+
+`openinv.access.equals.edit`: Allows editing players with equal access levels.  
+`openinv.access.equals.view`: Allows viewing players with equal access levels.  
+`openinv.access.equals.deny`: Denies viewing players with equal access levels.
 
 ### Spectator Mode Features (`openinv.spectate`)
 `openinv.spectate.click`: Perform normal inventory manipulation while in spectator mode.
