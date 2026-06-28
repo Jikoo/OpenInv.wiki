@@ -1,8 +1,8 @@
 If your server version is newer than the most recent entry in the table below, please check for a [pull request](https://github.com/Jikoo/OpenInv/pulls) adding support for it. If there isn't one, please open an [issue](https://github.com/Jikoo/OpenInv/issues). I'm happy to update, but I don't reliably notice when Minecraft updates because my friend group no longer plays regularly.
 
-| Server Version | Link                                                                                                                                |
+| Server Version | Release Link                                                                                                                        |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------|
-|26.2            |In progress; untested development builds available from Actions runs                                                                 |
+|26.2            |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |26.1.2-26.1     |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |1.21.11         |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.3.0               |
 |1.21.10         |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.1.5               |
