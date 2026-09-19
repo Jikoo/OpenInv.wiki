@@ -2,6 +2,7 @@ If your server version is newer than the most recent entry in the table below, p
 
 | Server Version | Release Link                                                                                                                        |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------|
+|26.3            |In progress; untested development builds available from Actions runs                                                                 |
 |26.2            |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |26.1.2-26.1     |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |1.21.11         |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.3.0               |
