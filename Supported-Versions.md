@@ -2,12 +2,12 @@ If your server version is newer than the most recent entry in the table below, p
 
 | Server Version | Release Link                                                                                                                        |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------|
-|26.3            |In progress; untested development builds available from Actions runs                                                                 |
+|26.3            |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |26.2            |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |26.1.2-26.1     |https://github.com/Jikoo/OpenInv/releases/latest                                                                                     |
 |1.21.11         |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.3.0               |
-|1.21.10         |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.1.15              |
-|1.21.9          |Paper: https://github.com/Jikoo/OpenInv/releases/latest<br>Spigot: Unsupported; upgrade to 1.21.10                                   |
+|1.21.10         |Paper: https://github.com/Jikoo/OpenInv/releases/tag/5.3.3<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.1.15           |
+|1.21.9          |Paper: https://github.com/Jikoo/OpenInv/releases/tag/5.3.3<br>Spigot: Unsupported; upgrade to 1.21.10                                |
 |1.21.8, 1.21.7  |Paper: https://github.com/Jikoo/OpenInv/releases/tag/5.3.2<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.1.13           |
 |1.21.6          |Paper: https://github.com/Jikoo/OpenInv/releases/tag/5.3.2<br>Spigot: Unsupported; upgrade to 1.21.8                                 |
 |1.21.5          |Paper: https://github.com/Jikoo/OpenInv/releases/tag/5.3.0<br>Spigot: https://github.com/Jikoo/OpenInv/releases/tag/5.1.11           |
